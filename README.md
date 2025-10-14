@@ -5,7 +5,7 @@
 |-------|-----------------------------------------------------------------------|-------------|
 | 1     | Project Group Formation.                                              | 19-07-2025  |
 | 2     | Project Topic Finalization.                                           | 16-08-2025  |
-| 3     | Guide suggested to focus on “Rental Room Finder for College Students” and start with Requirement Gathering, Existing System Study, and discuss project scope and feasibility. | 18-08-2025  |
+| 3     | Guide suggested to focus on “Emergency Blood Donation and Transfusion System” and start with Requirement Gathering, Existing System Study, and discuss project scope and feasibility. | 18-08-2025  |
 | 4     | System Designing – Prepared Data Flow Diagram and ER Diagram.         | 30-08-2025  |
 | 5     | Discussion on Software and Hardware Requirements with guide: Finalized tools, technologies, and platform to be used for the project. | 06-09-2025  |
 | 6     | Abstract – Short Summary/Overview of Project prepared.                | 10-09-2025  |
@@ -23,8 +23,8 @@
 The Rental Room Finder for College Students is a web-based platform designed to help students find affordable and verified rental rooms near their colleges. It enables owners to list rooms and students to search, filter, and book based on their preferences.  
 
 *Technologies Used:*  
-- Frontend: HTML, CSS
-- Backend: Python (Flask)  
+- Frontend: HTML, CSS , java script
+- Backend: node.js, js,
 - Database: MySQL  
 - Version Control: Git & GitHub  
 - Tools: VS Code 
@@ -32,9 +32,9 @@ The Rental Room Finder for College Students is a web-based platform designed to 
 ---
 
 *Team Members:*  
-- Member 1: Kunal Patil
-- Member 2: Utkarsh Narkhede 
-- Member 3: Gunjan Bhamare 
-- Member 4: Vrushali Wadile 
+- Member 1: Lalit Rathod
+- Member 2: Tushar Borse 
+- Member 3: Sumit Padmor 
+- Member 4: Darshan Shinde 
   
 *Guide:* Prof.Dr.U.M.Patil
