@@ -1,5 +1,6 @@
 # Project Logbook  
-### *Project Title:* Rental Room Finder for College Students  
+### *Project Title:* Emergency Blood Donation and Transfusion System
+ 
 
 | Sr.No |                           Contents                                    | Date        |
 |-------|-----------------------------------------------------------------------|-------------|
@@ -20,7 +21,7 @@
 ---
 
 *Project Description:*  
-The Rental Room Finder for College Students is a web-based platform designed to help students find affordable and verified rental rooms near their colleges. It enables owners to list rooms and students to search, filter, and book based on their preferences.  
+The Emergency Blood Donation and Transfusion System is a web-based platform designed to address critical blood shortages during medical emergencies.It creates a real-time digital network that connects hospitals, blood donors, and blood banks to ensure immediate access to life-saving blood units.The system provides role-based interfaces for hospitals, donors, and blood banks, enabling rapid hospital requests, instant donor notifications, and efficient blood-bank inventory management.Key features include live blood availability updates, advanced search for rare blood types, and a notification panel for urgent alerts.
 
 *Technologies Used:*  
 - Frontend: HTML, CSS , java script
@@ -37,4 +38,4 @@ The Rental Room Finder for College Students is a web-based platform designed to 
 - Member 3: Sumit Padmor 
 - Member 4: Darshan Shinde 
   
-*Guide:* Prof.Dr.U.M.Patil
+*Guide:* Prof. S. P. Saalunkhe 
