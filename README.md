@@ -1,73 +1,41 @@
-# Welcome to your Lovable project
+# Project Logbook  
+### *Project Title:* Emergency Blood Donation and Transfusion System
+ 
 
-## Project info
+| Sr.No |                           Contents                                    | Date        |
+|-------|-----------------------------------------------------------------------|-------------|
+| 1     | Project Group Formation.                                              | 19-07-2025  |
+| 2     | Project Topic Finalization.                                           | 16-08-2025  |
+| 3     | Guide suggested to focus on “Emergency Blood Donation and Transfusion System” and start with Requirement Gathering, Existing System Study, and discuss project scope and feasibility. | 18-08-2025  |
+| 4     | System Designing – Prepared Data Flow Diagram and ER Diagram.         | 30-08-2025  |
+| 5     | Discussion on Software and Hardware Requirements with guide: Finalized tools, technologies, and platform to be used for the project. | 06-09-2025  |
+| 6     | Abstract – Short Summary/Overview of Project prepared.                | 10-09-2025  |
+| 7     | Home page design (Basic layout for room listing and search feature).  | 13-09-2025  |
+| 8     | Login page design (Owner, Student).                                   | 15-09-2025  |
+| 9     | Registration page design (Owner, Student).                            | 17-09-2025  |
+| 10    | Designing and Implementation Progress – 1 / Project Monitoring – 1.   | 20-09-2025  |
+| 11    | Implementation Progress-2                                             | 27-09-2025  |
+| 12    | Project Interaction - Demo with Guide (Database creation and backend) | 3-10-2025   |
+| 13    | Implementation Progress – 3 / Project Monitoring – 2.                 | 14-10-2025  |
 
-**URL**: https://lovable.dev/projects/2d829d9a-66e4-4efc-9e8c-8894ee35b07e
+---
 
-## How can I edit this code?
+*Project Description:*  
+The Emergency Blood Donation and Transfusion System is a web-based platform designed to address critical blood shortages during medical emergencies.It creates a real-time digital network that connects hospitals, blood donors, and blood banks to ensure immediate access to life-saving blood units.The system provides role-based interfaces for hospitals, donors, and blood banks, enabling rapid hospital requests, instant donor notifications, and efficient blood-bank inventory management.Key features include live blood availability updates, advanced search for rare blood types, and a notification panel for urgent alerts.
 
-There are several ways of editing your application.
+*Technologies Used:*  
+- Frontend: HTML, CSS , java script
+- Backend: node.js, js,
+- Database: MySQL  
+- Version Control: Git & GitHub  
+- Tools: VS Code 
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/2d829d9a-66e4-4efc-9e8c-8894ee35b07e) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/2d829d9a-66e4-4efc-9e8c-8894ee35b07e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+*Team Members:*  
+- Member 1: Lalit Rathod
+- Member 2: Tushar Borse 
+- Member 3: Sumit Padmor 
+- Member 4: Darshan Shinde 
+  
+*Guide:* Prof. S. P. Saalunkhe 
